@@ -45,4 +45,10 @@ here the array `double *vars` has six numbers:
 `vars[0] = s; vars[1] = s1; vars[2] = s2; vars[3] = t1; 
 vars[4] = t2; vars[5] = m;`
 
-where `m` is a fermion mass in the light by light diagrams
+where `m` is a fermion mass in the light by light diagrams.
+
+***
+
+# Auxiliary functions
+
+Functions for basis master integrals and other functions are defined in **nlo_functions.c**
