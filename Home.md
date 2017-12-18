@@ -6,6 +6,7 @@ Here there is the result of the QED calculations of the next to leading order co
 The result of calculating the corrections is the realization of the analytical expressions in the form of functions in the language C.
 
 **1. All variables are dimensionless and must be dimensioned by the mass of the muon.**
+
 **2. For final result the number returned by the functions must be multiplied by (4 pi alpha)^4/m_{mu}^2.**
 
 # Main functions
